@@ -1,4 +1,4 @@
-Using React I was created a Wesite Landing page.
+Built a modern and responsive website landing page using React, showcasing clean UI design, reusable components, and efficient front-end development skills.
 
 # React + Vite
 
