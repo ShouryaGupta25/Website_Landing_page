@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/*// removing scrolbar*/
+#right::-webkit-scrollbar{   
+    display: none;
+}
